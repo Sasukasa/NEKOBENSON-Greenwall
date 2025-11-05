@@ -1,0 +1,19 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+	autocrlf = false
+	fsyncObjectFiles = false
+[user]
+	name = Sasukasa
+	email = sasukuworks@gmail.com
+[commit]
+	gpgsign = false
+[gc]
+	auto = 0
+[remote "origin"]
+	url = git@github.com:Sasukasa/NEKOBENSON-Greenwall.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
